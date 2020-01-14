@@ -6,4 +6,4 @@ Authors:
 * Paweł Kusiński @Djkusik  
 https://www.linkedin.com/in/pkusik/
 * Piotr Matląg @matlagp  
-https://www.linkedin.com/in/piotr-matl%C4%85g-172557199/
+https://www.linkedin.com/in/pmatlag/
