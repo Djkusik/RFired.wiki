@@ -60,7 +60,7 @@ void isTimeout(MFRC522::MIFARE_Key* key) {
 }
 ```  
 Every second timeout, we are making a fake authentication attempt that "resets" our problem. We know this is a really bad one.  
-Note: We do not want to use _PICC_HaltA_, because then we have to move our card/tag away from the module and approach it again.
+> Note: We do not want to use _PICC_HaltA_, because then we have to move our card/tag away from the module and approach it again.
 
 2. **Different keys on different sectors + library dumping functions**  
 Somehow connected with the previous one. The fastest way to read every sector from an RFID tag/card is to use library function _PICC_DumpMifareClassicToSerial_, which prints content in an elegant way, using one authentication key (we cannot pass more than one).  
