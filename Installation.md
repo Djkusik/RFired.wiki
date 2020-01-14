@@ -33,7 +33,7 @@ Real photo:
 <screen to be>-
 
 # Sofware
-1. To run the software, download our repository:
+1. To run the software, download our repository:  
 `git clone https://github.com/Djkusik/RFired.git`
 2. Open project (_./RFired/exploiter/rfired/rfired.ino_) in Arduino IDE.
 3. Transfer files (RFID default keys from _./RFired/exploiter/rfired/data/extended-std.keys_) using Arduino ESP32 filesystem uploader by selecting `Tools -> ESP32 Sketch Data Upload` (this operation is going to upload everything from _data_ folder to the microprocessor).
