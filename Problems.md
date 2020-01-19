@@ -65,3 +65,7 @@ Every second timeout, we are making a fake authentication attempt that "resets" 
 2. **Different keys on different sectors + library dumping functions**  
 Somehow connected with the previous one. The fastest way to read every sector from an RFID tag/card is to use library function _PICC_DumpMifareClassicToSerial_, which prints content in an elegant way, using one authentication key (we cannot pass more than one).  
 Logical would be, that if not every sector is encrypted with the key which we specified, then others (which are encrypted with this key) would be printed. That is not going to work - we have to write our own function or overwrite existing one (we are discussing between us about pull request to the library) using reconnecting method or even hacky one with counters.
+
+# Miscellaneous problems and considerations
+1. **EEPROM library deprecation for ESP32**   
+As per [Espressif EEPROM library README](https://github.com/espressif/arduino-esp32/blob/master/libraries/EEPROM/README.md) this way of using ESP32's memory is deprecated in favor of Preferences library, so this is what was used in Exploitable module for storing master tag UID.
