@@ -69,3 +69,8 @@ Logical would be, that if not every sector is encrypted with the key which we sp
 # Miscellaneous problems and considerations
 1. **EEPROM library deprecation for ESP32**   
 As per [Espressif EEPROM library README](https://github.com/espressif/arduino-esp32/blob/master/libraries/EEPROM/README.md) this way of using ESP32's memory is deprecated in favor of Preferences library, so this is what was used in Exploitable module for storing master tag UID.
+2. **Tags/cards could be broken easily**  
+One of our main problem was destroying tags/cards when writing the cloning function. Writing data to the card/tag is really sensitive operation, which could easily break it.  
+[[https://github.com/Djkusik/RFired/raw/master/assets/broken-sector.png]]  
+It is possible also to write wrong bytes, which leads to sector encrypted with an unknown key:  
+[[https://github.com/Djkusik/RFired/raw/master/assets/unknown-key.png]]
