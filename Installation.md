@@ -27,10 +27,10 @@ Once you do, verify that your board is working:
 6. You should periodically see the list of nearby wifi networks
 
 # Used assembly
-The only difference from the image is GND and 3v3 pins, which are connected on another side:
-<screen to be>
+The only difference from the image is GND and 3v3 pins, which are connected on another side:  
+[[https://github.com/Djkusik/RFired/raw/master/assets/assembly-scheme.png]]
 Real photo:
-<screen to be>-
+[[https://github.com/Djkusik/RFired/raw/master/assets/real-photo-exploiter.png]]
 
 # Sofware
 1. To run the software, download our repository:  
