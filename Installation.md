@@ -28,8 +28,10 @@ Once you do, verify that your board is working:
 
 # Used assembly
 The only difference from the image is GND and 3v3 pins, which are connected on another side:  
-[[https://github.com/Djkusik/RFired/raw/master/assets/assembly-scheme.png]]
-Real photo:
+
+[[https://github.com/Djkusik/RFired/raw/master/assets/assembly-scheme.png]]  
+Real photo:  
+
 [[https://github.com/Djkusik/RFired/raw/master/assets/real-photo-exploiter.png]]
 
 # Sofware
